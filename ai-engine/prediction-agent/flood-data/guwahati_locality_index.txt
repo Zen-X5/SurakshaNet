@@ -1,0 +1,29 @@
+Guwahati Flood-Prone Locality Index
+
+This file is a retrieval anchor for Guwahati-specific flood intelligence. Use it to connect rainfall forecasts to known flood-prone localities and drainage-sensitive wards.
+
+High-priority locality tags:
+- Hatigaon
+- Beltola
+- Rukminigaon
+- Six Mile
+- Khanapara
+- Anil Nagar
+- Nabin Nagar
+- Geetanagar
+- Chandmari
+- Maligaon
+- Jalukbari
+- Panjabari
+- Noonmati
+- Bharalumukh
+- Zoo Road
+
+Common risk patterns:
+- Low-lying urban pockets with repeated waterlogging
+- Drainage bottlenecks after short but intense rainfall
+- Backflow from blocked drains and culverts
+- Hill runoff from nearby elevated catchments into basin-like zones
+- Traffic corridor flooding on arterial roads and junctions
+
+Use this document as a locality map for semantic retrieval when the forecast target is inside Guwahati or nearby Assam urban basins.

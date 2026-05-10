@@ -1,0 +1,7 @@
+Satellite and Weather Intelligence Summary
+
+Satellite-style flood intelligence should look for repeated moisture bands, persistent convective cloud clusters, and multi-hour rain corridors over Meghalaya and Assam. The most important signal is not just a single intense burst, but a pattern of back-to-back rainfall that keeps the ground saturated.
+
+If cloud systems remain parked over Meghalaya and the Assam basin, downstream runoff risk rises. If the same corridor returns again and again within a 24 to 48 hour window, flood probability increases even before the maximum local rainfall is reached.
+
+This knowledge base treats rainfall accumulation, upstream moisture persistence, and multi-day saturation as strong indicators of future urban flooding risk.

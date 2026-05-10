@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 03</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .flow-arrow::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: var(--primary);
+            box-shadow: 0 0 10px var(--primary);
+            animation: flowProgress 3s infinite linear;
+        }
+        @keyframes flowProgress {
+            0% { width: 0; left: 0; opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { width: 0; left: 100%; opacity: 0; }
+        }
+
+        .zoom-out-container {
+            transform: scale(0.9);
+            transform-origin: center top;
+            animation: zoomOutEffect 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        @keyframes zoomOutEffect {
+            from { transform: scale(1.1); opacity: 0; }
+            to { transform: scale(0.9); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-decor">
+        <svg class="svg-grid" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#gridPattern)"></rect>
+        </svg>
+        <div class="vignette"></div>
+        <div class="glow-spot" style="top: -10%; left: -10%;"></div>
+    </div>
+
+    <div class="slide-container">
+        <div class="zoom-out-container flex flex-col flex-1">
+            <div class="mb-6 text-center">
+                <h2 class="orbitron text-4xl font-bold mb-2 uppercase">How It <span class="text-cyan-400">Works</span></h2>
+                <div class="w-16 h-1 bg-cyan-500 mx-auto"></div>
+                <p class="text-slate-500 mt-2 font-mono text-[10px] uppercase tracking-[0.4rem]">Autonomous Intelligence Loop & Technical Nexus</p>
+            </div>
+            
+            <div class="flex-1 flex flex-col gap-6 max-w-7xl mx-auto w-full">
+                <!-- TOP: Agent Workflow -->
+                <div class="glass-card flex-[1.5] flex flex-col border-cyan-500/20 relative overflow-hidden bg-slate-900/40">
+                    <div class="absolute top-4 right-6 orbitron text-[8px] text-cyan-500/50 tracking-[0.2rem]">AUTONOMOUS_INTELLIGENCE_LOOP</div>
+                    <div class="flex-1 flex items-center justify-between px-20 relative">
+                        <div class="flex flex-col items-center gap-3 z-10 animate-fade-up">
+                            <div class="w-20 h-20 rounded-full bg-slate-800 border-2 border-slate-700 flex items-center justify-center text-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.1)]">
+                                <i class="fas fa-satellite-dish text-3xl"></i>
+                            </div>
+                            <div class="text-center">
+                                <span class="orbitron text-[11px] font-bold block">SENSE</span>
+                                <span class="text-[9px] text-slate-500">CCTV + Sensors</span>
+                            </div>
+                        </div>
+                        <div class="flex-1 h-0.5 bg-gradient-to-r from-cyan-500/50 to-purple-500/50 mx-4 relative flow-arrow"></div>
+                        <div class="flex flex-col items-center gap-3 z-10 animate-fade-up animate-delay-1">
+                            <div class="w-28 h-28 rounded-full bg-cyan-500/10 border-2 border-cyan-500 flex items-center justify-center relative shadow-[0_0_40px_rgba(34,211,238,0.2)]">
+                                <div class="absolute inset-0 rounded-full border border-cyan-400 animate-ping opacity-10"></div>
+                                <i class="fas fa-brain text-5xl text-cyan-400"></i>
+                            </div>
+                            <div class="text-center">
+                                <span class="orbitron text-[11px] font-bold text-cyan-400 block uppercase">Gemini Agent</span>
+                                <span class="text-[9px] text-slate-400">RAG Reasoning</span>
+                            </div>
+                        </div>
+                        <div class="flex-1 h-0.5 bg-gradient-to-r from-purple-500/50 to-emerald-500/50 mx-4 relative flow-arrow"></div>
+                        <div class="flex flex-col items-center gap-3 z-10 animate-fade-up animate-delay-2">
+                            <div class="w-20 h-20 rounded-full bg-slate-800 border-2 border-slate-700 flex items-center justify-center text-emerald-400 shadow-[0_0_20px_rgba(16,185,129,0.1)]">
+                                <i class="fas fa-truck-medical text-3xl"></i>
+                            </div>
+                            <div class="text-center">
+                                <span class="orbitron text-[11px] font-bold block">RESPOND</span>
+                                <span class="text-[9px] text-emerald-500/80 font-bold uppercase">NGO Assignment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BOTTOM: Technical Details Grid -->
+                <div class="grid grid-cols-2 gap-6 flex-1">
+                    <div class="glass-card border-purple-500/20 flex flex-col p-6 animate-fade-up animate-delay-3">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-10 h-10 rounded bg-purple-500/10 flex items-center justify-center text-purple-400">
+                                <i class="fas fa-microchip text-xl"></i>
+                            </div>
+                            <h4 class="orbitron text-xs font-bold text-purple-400 uppercase tracking-widest">Neural Core</h4>
+                        </div>
+                        <div class="flex-1 grid grid-cols-2 gap-4">
+                            <div class="bg-slate-950/50 p-4 rounded border border-slate-800 flex flex-col justify-center">
+                                <div class="text-[9px] text-slate-500 orbitron mb-1">VISION</div>
+                                <div class="text-xs font-bold uppercase">YOLOv8 Engine</div>
+                            </div>
+                            <div class="bg-slate-950/50 p-4 rounded border border-slate-800 flex flex-col justify-center">
+                                <div class="text-[9px] text-slate-500 orbitron mb-1">FORECAST</div>
+                                <div class="text-xs font-bold uppercase">Flood Predict</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card border-blue-500/20 flex flex-col p-6 animate-fade-up animate-delay-3">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-10 h-10 rounded bg-blue-500/10 flex items-center justify-center text-blue-400">
+                                <i class="fas fa-network-wired text-xl"></i>
+                            </div>
+                            <h4 class="orbitron text-xs font-bold text-blue-400 uppercase tracking-widest">System Nexus</h4>
+                        </div>
+                        <div class="flex-1 flex flex-col justify-center relative px-2">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex flex-col items-center gap-1 w-16">
+                                    <i class="fas fa-mobile-screen text-pink-500 text-sm"></i>
+                                    <span class="text-[7px] text-slate-500 orbitron uppercase">Mobile</span>
+                                </div>
+                                <i class="fas fa-right-left text-slate-700 text-[10px]"></i>
+                                <div class="flex flex-col items-center gap-1 w-20 bg-cyan-500/5 rounded p-2 border border-cyan-500/20">
+                                    <i class="fas fa-server text-cyan-400 text-lg"></i>
+                                    <span class="text-[7px] text-slate-300 orbitron uppercase">Backend</span>
+                                </div>
+                                <i class="fas fa-right-left text-slate-700 text-[10px]"></i>
+                                <div class="flex flex-col items-center gap-1 w-16">
+                                    <i class="fas fa-desktop text-blue-400 text-sm"></i>
+                                    <span class="text-[7px] text-slate-500 orbitron uppercase">Web</span>
+                                </div>
+                            </div>
+                            <div class="flex justify-center mt-2">
+                                <div class="flex items-center gap-3 bg-purple-500/10 border border-purple-500/30 rounded-full px-4 py-1.5">
+                                    <i class="fas fa-brain text-purple-400 text-xs"></i>
+                                    <span class="text-[8px] text-slate-300 orbitron font-bold">AI ENGINE (FASTAPI)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-indicator">03 // HOW IT WORKS</div>
+    <div class="nav-controls">
+        <a href="02_solution.html" class="btn-nav">
+            <i class="fas fa-chevron-left"></i> PREV
+        </a>
+        <a href="04_gemini_integration.html" class="btn-nav">
+            NEXT <i class="fas fa-chevron-right"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') window.location.href = '04_gemini_integration.html';
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') window.location.href = '02_solution.html';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 08</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .zoom-out-container {
+            transform: scale(0.9);
+            transform-origin: center top;
+            animation: zoomOutEffect 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        @keyframes zoomOutEffect {
+            from { transform: scale(1.1); opacity: 0; }
+            to { transform: scale(0.9); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-decor">
+        <svg class="svg-grid" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#gridPattern)"></rect>
+        </svg>
+        <div class="vignette"></div>
+        <div class="glow-spot" style="top: -10%; left: -10%;"></div>
+    </div>
+
+    <div class="slide-container">
+        <div class="zoom-out-container flex flex-col flex-1">
+            <div class="mb-10 text-center">
+                <h2 class="orbitron text-5xl font-bold mb-2 uppercase">Impact & <span class="text-cyan-400">Vision</span></h2>
+                <div class="w-24 h-1.5 bg-cyan-500 mb-4 mx-auto"></div>
+                <p class="text-slate-500 font-mono text-xs uppercase tracking-[0.4rem]">Saving Lives Through Autonomous Intelligence</p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-12 flex-1 max-w-7xl mx-auto w-full">
+                <!-- Left: Quantitative Impact -->
+                <div class="flex flex-col justify-center space-y-8 animate-fade-up">
+                    <div class="glass-card border-cyan-500/10 p-6 hover:bg-cyan-500/5 transition-all group">
+                        <div class="flex items-center gap-6 mb-4">
+                            <div class="text-6xl font-black orbitron text-cyan-400 group-hover:scale-105 transition-transform">-80%</div>
+                            <div>
+                                <h4 class="orbitron text-sm font-bold uppercase">Latency Reduction</h4>
+                                <p class="text-[10px] text-slate-500 font-bold uppercase tracking-widest">Response Time Optimization</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-400 leading-relaxed border-l-2 border-cyan-500/20 pl-4">
+                            By eliminating the "Human-in-the-Loop" requirement, SurakshaNet identifies disasters within seconds, maximizing the critical response window.
+                        </p>
+                    </div>
+                    <div class="glass-card border-emerald-500/10 p-6 hover:bg-emerald-500/5 transition-all group">
+                        <div class="flex items-center gap-6 mb-4">
+                            <div class="text-6xl font-black orbitron text-emerald-400 group-hover:scale-105 transition-transform">100%</div>
+                            <div>
+                                <h4 class="orbitron text-sm font-bold uppercase">Coverage Uptime</h4>
+                                <p class="text-[10px] text-slate-500 font-bold uppercase tracking-widest">Continuous Urban Monitoring</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-400 leading-relaxed border-l-2 border-emerald-500/20 pl-4">
+                            Our autonomous monitoring never suffers from fatigue, ensuring 24/7 surveillance across thousands of city nodes.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="glass-card accent-border border-cyan-500 flex flex-col p-8 bg-gradient-to-br from-slate-900 to-slate-950 relative overflow-hidden animate-fade-up animate-delay-1">
+                    <h3 class="orbitron text-xl mb-8 border-b border-slate-800 pb-4 tracking-widest text-cyan-300 uppercase">Phase 2 Roadmap</h3>
+                    <div class="space-y-8">
+                        <div class="flex gap-5 group">
+                            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400">
+                                <i class="fas fa-paper-plane"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold orbitron text-slate-200 uppercase">Drone Swarms</h4>
+                                <p class="text-[10px] text-slate-500 mt-1">Autonomous UAVs for instant visual confirmation in hazard zones.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-5 group">
+                            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400">
+                                <i class="fas fa-traffic-light"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold orbitron text-slate-200 uppercase">Smart City Sync</h4>
+                                <p class="text-[10px] text-slate-500 mt-1">Creating "Green Corridors" for emergency vehicles via V2X protocols.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-5 group">
+                            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400">
+                                <i class="fas fa-camera-rotate"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold orbitron text-slate-200 uppercase">Mobile Camera AI</h4>
+                                <p class="text-[10px] text-slate-500 mt-1">Leveraging citizen smartphone cameras for instant Edge AI verification.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-auto pt-8 text-center border-t border-slate-800/50">
+                        <span class="orbitron text-[10px] text-cyan-500/50 tracking-[0.6rem] uppercase font-bold animate-pulse">Building the Future</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-indicator">08 // IMPACT & VISION</div>
+    <div class="nav-controls">
+        <a href="07_tech_stack.html" class="btn-nav">
+            <i class="fas fa-chevron-left"></i> PREV
+        </a>
+        <button onclick="window.location.href='01_crisis.html'" class="btn-nav">
+            RESTART <i class="fas fa-rotate"></i>
+        </button>
+    </div>
+
+    <script>
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') window.location.href = '01_crisis.html';
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') window.location.href = '07_tech_stack.html';
+        });
+    </script>
+</body>
+</html>

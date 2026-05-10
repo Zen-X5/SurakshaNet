@@ -1,0 +1,16 @@
+Beltola Flood History and Vulnerability
+
+Beltola experiences recurring rain-related waterlogging, especially where road surfaces, market activity, and drainage inlets create bottlenecks.
+
+Observed recurring issues:
+- Flooded lanes after heavy showers and prolonged rain
+- Water accumulation near market and residential corridors
+- Drain overflow where outlets are partially blocked
+- Movement disruption for pedestrians, vehicles, and service access
+
+Why the AI should care:
+- Beltola should be treated as a repeat-event locality for Guwahati flood mapping.
+- If the forecast shows multi-hour rain persistence, Beltola should move up in severity even when the total rainfall is not extreme.
+
+Useful retrieval terms:
+Beltola, waterlogging, market corridor, drainage choke point, low-lying road, recurring flood pocket.

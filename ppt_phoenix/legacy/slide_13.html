@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 13</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 60px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        .phase-preview {
+            background: rgba(255,255,255,0.15);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 40px;
+            max-width: 900px;
+            border-left: 5px solid #ffd700;
+        }
+        .phase-title {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #ffd700;
+            margin-bottom: 15px;
+        }
+        .phase-desc {
+            font-size: 1.2em;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        .phase-features {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255,255,255,0.3);
+        }
+        .feature {
+            flex: 1;
+            font-size: 0.95em;
+        }
+        .feature-icon {
+            font-size: 1.8em;
+            margin-bottom: 8px;
+        }
+        .cta-section {
+            margin-top: 40px;
+        }
+        .cta-title {
+            font-size: 2.2em;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            background: white;
+            color: #667eea;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+        .footer-message {
+            font-size: 1.2em;
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            line-height: 1.8;
+        }
+        .highlight {
+            color: #ffd700;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>🔮 What's Next?</h1>
+        
+        <!-- Phase 2 Preview -->
+        <div class="phase-preview">
+            <div class="phase-title">🚗 Phase 2: Multi-Hazard Detection</div>
+            <div class="phase-desc">Beyond floods → Accident Detection, Fire Detection, Road Hazards</div>
+            <div class="phase-features">
+                <div class="feature">
+                    <div class="feature-icon">🚗</div>
+                    <div><strong>Accident Detection</strong></div>
+                    <div style="font-size: 0.85em; opacity: 0.9;">Vehicle collision & traffic incident detection</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔥</div>
+                    <div><strong>Fire Detection</strong></div>
+                    <div style="font-size: 0.85em; opacity: 0.9;">Early smoke & flame identification</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🚧</div>
+                    <div><strong>Road Hazards</strong></div>
+                    <div style="font-size: 0.85em; opacity: 0.9;">Debris, obstacles, obstructions</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="cta-section">
+            <div class="cta-title">Join Us!</div>
+            <div class="cta-buttons">
+                <button class="btn">💬 Partner With Us</button>
+                <button class="btn">🔗 Deploy Now</button>
+                <button class="btn">📧 Contact</button>
+            </div>
+            
+            <div class="footer-message">
+                <div style="font-size: 1.3em; margin-bottom: 10px;">
+                    <span class="highlight">Together, we make cities smarter & safer</span>
+                </div>
+                <div style="font-size: 0.95em;">
+                    Every second saved is a life protected. 🛡️
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

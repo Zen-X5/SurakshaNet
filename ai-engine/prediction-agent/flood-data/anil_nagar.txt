@@ -1,0 +1,16 @@
+Anil Nagar Flood History and Vulnerability
+
+Anil Nagar is vulnerable to waterlogging and localized flooding due to compact urban layout, drain stress, and connected runoff from surrounding wards.
+
+Observed recurring issues:
+- Rainwater pooling in streets and lower lanes
+- Poor drainage clearance after heavy showers
+- Short-lived but disruptive flood events
+- Increased sensitivity when nearby areas receive the same rain band
+
+Why the AI should care:
+- Anil Nagar should be used as an evidence point for urban drainage vulnerability in central Guwahati.
+- If the agent retrieves this locality alongside Hatigaon, Beltola, or Geetanagar, that is a strong sign of city-wide rainfall impact.
+
+Useful retrieval terms:
+Anil Nagar, urban flooding, drainage stress, low-lying lane, rainfall accumulation, stormwater overflow.

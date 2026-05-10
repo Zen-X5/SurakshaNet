@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 8</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #1a3a52;
+            padding: 60px 80px;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 40px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+        .arch-container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 1300px;
+            width: 100%;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>System Architecture</h1>
+        <div class="arch-container">
+            <svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- Layer 1: Input -->
+                <rect x="30" y="30" width="120" height="80" fill="#0f2557" stroke="#00a8e8" stroke-width="2" rx="6"/>
+                <text x="90" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="white">CCTV Feeds</text>
+                
+                <rect x="170" y="30" width="120" height="80" fill="#0f2557" stroke="#00a8e8" stroke-width="2" rx="6"/>
+                <text x="230" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Live Streams</text>
+                
+                <rect x="310" y="30" width="120" height="80" fill="#0f2557" stroke="#00a8e8" stroke-width="2" rx="6"/>
+                <text x="370" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Mobile Inputs</text>
+                
+                <!-- Arrow down -->
+                <line x1="90" y1="110" x2="90" y2="140" stroke="#00a8e8" stroke-width="2"/>
+                <line x1="230" y1="110" x2="230" y2="140" stroke="#00a8e8" stroke-width="2"/>
+                <line x1="370" y1="110" x2="370" y2="140" stroke="#00a8e8" stroke-width="2"/>
+                
+                <!-- Layer 2: AI Engine -->
+                <rect x="80" y="150" width="520" height="100" fill="#00a8e8" stroke="#0f2557" stroke-width="2" rx="6"/>
+                <text x="340" y="185" font-size="16" font-weight="bold" text-anchor="middle" fill="white">AI DETECTION ENGINE</text>
+                <text x="340" y="210" font-size="13" text-anchor="middle" fill="white">YOLOv8 Multi-Hazard Detection | Node.js Backend | GPU Inference</text>
+                
+                <!-- Arrow down -->
+                <line x1="340" y1="250" x2="340" y2="280" stroke="#00a8e8" stroke-width="2"/>
+                
+                <!-- Layer 3: Output/Distribution -->
+                <rect x="30" y="300" width="130" height="80" fill="#00a8e8" stroke="#0f2557" stroke-width="2" rx="6"/>
+                <text x="95" y="330" font-size="13" font-weight="bold" text-anchor="middle" fill="white">Citizen App</text>
+                <text x="95" y="350" font-size="11" text-anchor="middle" fill="white">SMS/Push Alerts</text>
+                
+                <rect x="180" y="300" width="130" height="80" fill="#00a8e8" stroke="#0f2557" stroke-width="2" rx="6"/>
+                <text x="245" y="330" font-size="13" font-weight="bold" text-anchor="middle" fill="white">NGO Dashboard</text>
+                <text x="245" y="350" font-size="11" text-anchor="middle" fill="white">Live Map & Incidents</text>
+                
+                <rect x="330" y="300" width="130" height="80" fill="#00a8e8" stroke="#0f2557" stroke-width="2" rx="6"/>
+                <text x="395" y="330" font-size="13" font-weight="bold" text-anchor="middle" fill="white">Authority Portal</text>
+                <text x="395" y="350" font-size="11" text-anchor="middle" fill="white">Crisis Management</text>
+                
+                <rect x="480" y="300" width="130" height="80" fill="#00a8e8" stroke="#0f2557" stroke-width="2" rx="6"/>
+                <text x="545" y="330" font-size="13" font-weight="bold" text-anchor="middle" fill="white">Database</text>
+                <text x="545" y="350" font-size="11" text-anchor="middle" fill="white">Analytics & History</text>
+                
+                <!-- Connections -->
+                <line x1="200" y1="250" x2="95" y2="300" stroke="#00a8e8" stroke-width="2" stroke-dasharray="4,4"/>
+                <line x1="270" y1="250" x2="245" y2="300" stroke="#00a8e8" stroke-width="2" stroke-dasharray="4,4"/>
+                <line x1="360" y1="250" x2="395" y2="300" stroke="#00a8e8" stroke-width="2" stroke-dasharray="4,4"/>
+                <line x1="420" y1="250" x2="545" y2="300" stroke="#00a8e8" stroke-width="2" stroke-dasharray="4,4"/>
+                
+                <!-- Tech stack -->
+                <text x="750" y="50" font-size="12" fill="#0f2557" font-weight="bold">Technology Stack</text>
+                <text x="750" y="75" font-size="11" fill="#555">Backend: Node.js + Express</text>
+                <text x="750" y="95" font-size="11" fill="#555">AI: YOLOv8 + PyTorch</text>
+                <text x="750" y="115" font-size="11" fill="#555">Frontend: React</text>
+                <text x="750" y="135" font-size="11" fill="#555">Mobile: React Native</text>
+                <text x="750" y="155" font-size="11" fill="#555">Database: MongoDB</text>
+                <text x="750" y="175" font-size="11" fill="#555">Deployment: Docker + Kubernetes</text>
+                <text x="750" y="195" font-size="11" fill="#555">GPU: T4/V100 Inference</text>
+            </svg>
+        </div>
+    </div>
+</body>
+</html>

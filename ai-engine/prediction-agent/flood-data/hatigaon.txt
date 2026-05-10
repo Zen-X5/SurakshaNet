@@ -1,0 +1,17 @@
+Hatigaon Flood History and Vulnerability
+
+Hatigaon is one of the most flood-sensitive pockets in Guwahati because rainfall quickly accumulates in low-lying streets, apartment clusters, and roadside drains.
+
+Observed recurring issues:
+- Waterlogging after continuous rain
+- Slow drainage clearance in residential lanes
+- Backflow from clogged drains during peak rainfall
+- Traffic disruption around internal roads and junctions
+
+Why the AI should care:
+- If rainfall is sustained over 24 to 72 hours, Hatigaon often reacts earlier than surrounding zones.
+- Even moderate rain can produce visible flooding if the drainage network is already saturated.
+- The area should be tagged with high urban exposure and high retrieval priority.
+
+Useful retrieval terms:
+Hatigaon, low-lying, waterlogging, drainage bottleneck, residential flooding, Guwahati basin, stormwater overflow.

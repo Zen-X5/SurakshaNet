@@ -1,0 +1,9 @@
+Guwahati Flood Intelligence Brief
+
+Guwahati is a recurring urban flood hotspot in Assam. Historical flood monitoring repeatedly points to low-lying basins, drainage chokepoints, and hill runoff interacting with the built-up city. The most sensitive localities include Hatigaon, Beltola, Rukminigaon, Anil Nagar, Nabin Nagar, Ganeshguri, Zoo Road, Chandmari, Six Mile, Khanapara, Bharalumukh, Jalukbari, Panjabari, Geetanagar, Maligaon, and Noonmati.
+
+The city becomes vulnerable when short bursts of rain combine with already saturated ground, blocked storm drains, road-side encroachment, and reduced infiltration due to wetland loss. Flooding tends to reappear in the same pockets because the terrain is uneven and water naturally collects in low-lying urban basins.
+
+Meghalaya and Cherrapunji rainfall is an important upstream signal for Guwahati. Heavy rain there can accelerate runoff toward downstream channels and flood-sensitive basins around Guwahati, especially when the local drainage network is already under stress.
+
+When using flood intelligence for Guwahati, prioritize repeated flood zones, drainage constraint reports, terrain context, and upstream rainfall from Meghalaya rather than relying on a single local weather reading.

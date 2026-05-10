@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 04</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .zoom-out-container {
+            transform: scale(0.9);
+            transform-origin: center top;
+            animation: zoomOutEffect 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        @keyframes zoomOutEffect {
+            from { transform: scale(1.1); opacity: 0; }
+            to { transform: scale(0.9); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-decor">
+        <svg class="svg-grid" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#gridPattern)"></rect>
+        </svg>
+        <div class="vignette"></div>
+        <div class="glow-spot" style="top: -10%; right: -10%; background: radial-gradient(circle, rgba(168, 85, 247, 0.2) 0%, transparent 70%);"></div>
+    </div>
+
+    <div class="slide-container">
+        <div class="zoom-out-container flex flex-col flex-1">
+            <div class="mb-8 text-center">
+                <h2 class="orbitron text-4xl font-bold mb-2 uppercase">Gemini API <span class="text-purple-400">Integration</span></h2>
+                <div class="w-16 h-1 bg-purple-500 mx-auto"></div>
+                <p class="text-slate-500 mt-2 font-mono text-[10px] uppercase tracking-[0.4rem]">Cognitive Core & Autonomous Reasoning Trace</p>
+            </div>
+            <div class="grid grid-cols-2 gap-12 flex-1 items-center max-w-7xl mx-auto w-full">
+                <div class="flex flex-col justify-center space-y-6 animate-fade-up">
+                    <div class="glass-card accent-border border-purple-500">
+                        <h3 class="orbitron text-lg text-purple-400 mb-4">Autonomous Prediction Agent</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Gemini acts as the "Cognitive Core," performing high-level reasoning over multi-source environmental data to predict disasters before they occur.
+                        </p>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded bg-purple-500/10 flex items-center justify-center text-purple-400 flex-shrink-0">
+                                <i class="fas fa-arrows-spin"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold orbitron uppercase">Round Robin Key Cycling</h4>
+                                <p class="text-[10px] text-slate-500">Cycling 15 API keys to ensure 100% uptime and bypass rate limits.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded bg-purple-500/10 flex items-center justify-center text-purple-400 flex-shrink-0">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold orbitron uppercase">Agentic Triage Logic</h4>
+                                <p class="text-[10px] text-slate-500">Fusing weather forecasts with historical flood data for impact assessment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-950 rounded-xl border border-purple-500/30 p-6 flex flex-col animate-fade-up animate-delay-1 relative overflow-hidden h-[400px] shadow-[0_0_50px_rgba(168,85,247,0.1)]">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-[10px] orbitron text-purple-400 uppercase tracking-widest">Agentic Trace</span>
+                        <span class="px-2 py-0.5 bg-purple-500/20 text-purple-400 rounded text-[8px] font-mono">GEMINI-1.5-FLASH</span>
+                    </div>
+                    <div class="flex-1 mono text-[11px] text-slate-400 overflow-hidden leading-relaxed">
+                        <div class="text-purple-300"># Input: Guwahati, Assam | Rain: 45mm/24h</div>
+                        <div class="mt-2 text-slate-500">> Querying RAG (Pinecone) for patterns...</div>
+                        <div class="text-slate-500">> Found: Repeated waterlogging in Hatigaon.</div>
+                        <div class="mt-2 text-cyan-300">> Reasoning: Rainfall exceeds absorption threshold. Upstream runoff confirmed via OpenWeather.</div>
+                        <div class="mt-2 text-emerald-300"># Output: FLOOD PREDICTION - HIGH</div>
+                        <div class="text-emerald-300"># Confidence: 89% | Action: Gov Alert</div>
+                    </div>
+                    <div class="scanline opacity-10"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-indicator">04 // GEMINI INTEGRATION</div>
+    <div class="nav-controls">
+        <a href="03_how_it_works.html" class="btn-nav">
+            <i class="fas fa-chevron-left"></i> PREV
+        </a>
+        <a href="05_mobile_ecosystem.html" class="btn-nav">
+            NEXT <i class="fas fa-chevron-right"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') window.location.href = '05_mobile_ecosystem.html';
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') window.location.href = '03_how_it_works.html';
+        });
+    </script>
+</body>
+</html>

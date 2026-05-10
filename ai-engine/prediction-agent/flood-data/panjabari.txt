@@ -1,0 +1,16 @@
+Panjabari Flood History and Vulnerability
+
+Panjabari can experience drainage stress and localized flooding where water flows from nearby elevated or developed zones into lower catchment areas.
+
+Observed recurring issues:
+- Water accumulation after long rain spells
+- Drain and roadside overflow
+- Localized impact in residential pockets
+- Sensitivity to prolonged rainfall rather than only short spikes
+
+Why the AI should care:
+- Panjabari is useful as an upstream-to-downstream runoff context locality for Guwahati.
+- Include it when forecasting urban saturation and basin overflow risk.
+
+Useful retrieval terms:
+Panjabari, runoff accumulation, drainage stress, residential flooding, Guwahati locality.

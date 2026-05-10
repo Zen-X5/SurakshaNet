@@ -1,0 +1,1 @@
+"""SurakshaNet prediction agent package."""

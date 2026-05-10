@@ -1,0 +1,6 @@
+names:
+- flood
+nc: 1
+path: E:\SurakshaNet\datasets\floodnet_yolo
+train: images/train
+val: images/val

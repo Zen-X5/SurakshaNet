@@ -1,0 +1,9 @@
+Drainage, Terrain, and Urban Flood Sensitivity
+
+Urban flooding in Assam is amplified by drainage constraints, terrain mismatch, and changing land use. Roads, flyovers, culverts, blocked stormwater channels, sediment buildup, and reduced infiltration can all cause water to pond quickly after rain begins.
+
+Low-lying localities are usually more vulnerable than elevated neighborhoods because runoff naturally accumulates there. If wetlands are lost or filled, the city loses natural storage capacity and water reaches homes and roads faster.
+
+Terrain matters as much as rainfall. Steeper slopes can push water downhill into basin areas, while flat or poorly drained basins can trap water for longer periods. A flood-prone locality should be treated as repeatedly vulnerable if it sits in a low-lying basin, near riverbanks, or below runoff paths from nearby hills.
+
+Flood prediction should explain whether the risk is driven by drainage failure, terrain trap points, upstream runoff, or repeated historical waterlogging. A good disaster engine should not only say "rain is high"; it should identify why the rain turns into flooding.

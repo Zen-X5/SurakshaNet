@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 06</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .zoom-out-container {
+            transform: scale(0.65);
+            transform-origin: center center;
+            animation: zoomOutEffect 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+        }
+
+        @keyframes zoomOutEffect {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(0.65); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-decor">
+        <svg class="svg-grid" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#gridPattern)"></rect>
+        </svg>
+        <div class="vignette"></div>
+    </div>
+
+    <div class="slide-container items-center justify-center">
+        <div class="zoom-out-container w-full">
+            <div class="mb-4 text-center">
+                <h2 class="orbitron text-5xl font-bold mb-2 uppercase">Live Demo: <span class="text-cyan-400">Key Screens</span></h2>
+                <div class="w-24 h-1.5 bg-cyan-500 mx-auto"></div>
+                <p class="text-slate-500 mt-4 font-mono text-xs uppercase tracking-[0.6rem]">Full Ecosystem Visualization</p>
+            </div>
+            
+            <div class="grid grid-cols-3 grid-rows-2 gap-6 max-w-[1400px] mx-auto w-full p-8">
+                <!-- Screen 1: Gov Dashboard -->
+                <div class="glass-card p-0 overflow-hidden border-cyan-500/20 group animate-fade-up aspect-video">
+                    <div class="h-full relative bg-slate-950/40 p-2">
+                        <img src="img1.png" alt="Gov Dashboard" class="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end">
+                            <span class="orbitron text-xs font-bold text-cyan-400 tracking-widest">01 // GOV COMMAND CENTER</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Screen 2: Citizen App -->
+                <div class="glass-card p-0 overflow-hidden border-pink-500/20 group animate-fade-up animate-delay-1 aspect-video">
+                    <div class="h-full relative bg-slate-950/40 p-2">
+                        <img src="img2.png" alt="Citizen App" class="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end">
+                            <span class="orbitron text-xs font-bold text-pink-400 tracking-widest">02 // CITIZEN SAFETY MAP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Screen 3: Flood Prediction -->
+                <div class="glass-card p-0 overflow-hidden border-blue-500/20 group animate-fade-up animate-delay-2 aspect-video">
+                    <div class="h-full relative bg-slate-950/40 p-2">
+                        <img src="img3.png" alt="Flood Prediction" class="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end">
+                            <span class="orbitron text-xs font-bold text-blue-400 tracking-widest">03 // FLOOD FORECASTING</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Screen 4: NGO Portal -->
+                <div class="glass-card p-0 overflow-hidden border-emerald-500/20 group animate-fade-up animate-delay-3 aspect-video">
+                    <div class="h-full relative bg-slate-950/40 p-2">
+                        <img src="img4.png" alt="NGO Portal" class="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end">
+                            <span class="orbitron text-xs font-bold text-emerald-400 tracking-widest">04 // NGO TASK MANAGER</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Screen 5: CCTV AI -->
+                <div class="glass-card p-0 overflow-hidden border-red-500/20 group animate-fade-up animate-delay-4 aspect-video">
+                    <div class="h-full relative bg-slate-950/40 p-2">
+                        <img src="img5.png" alt="CCTV AI" class="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end">
+                            <span class="orbitron text-xs font-bold text-red-500 tracking-widest">05 // CCTV AI ANALYTICS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Screen 6: RAG Intelligence -->
+                <div class="glass-card p-0 overflow-hidden border-purple-500/20 group animate-fade-up animate-delay-5 aspect-video">
+                    <div class="h-full relative bg-slate-950/40 p-2">
+                        <img src="img6.png" alt="RAG Intelligence" class="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end">
+                            <span class="orbitron text-xs font-bold text-purple-400 tracking-widest">06 // RAG INTELLIGENCE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-indicator">06 // LIVE DEMO</div>
+    <div class="nav-controls">
+        <a href="05_mobile_ecosystem.html" class="btn-nav">
+            <i class="fas fa-chevron-left"></i> PREV
+        </a>
+        <a href="07_tech_stack.html" class="btn-nav">
+            NEXT <i class="fas fa-chevron-right"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') window.location.href = '07_tech_stack.html';
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') window.location.href = '05_mobile_ecosystem.html';
+        });
+    </script>
+</body>
+</html>

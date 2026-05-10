@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 9</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #0f2557 0%, #1a3a52 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        .pipeline-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            width: 100%;
+            gap: 15px;
+        }
+        .pipeline-step {
+            flex: 1;
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            text-align: center;
+            border: 2px solid rgba(255,255,255,0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 180px;
+        }
+        .step-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .step-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+        }
+        .step-desc {
+            font-size: 0.95em;
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+        .arrow {
+            font-size: 1.8em;
+            color: white;
+        }
+        .timeline {
+            max-width: 1200px;
+            width: 100%;
+            margin-top: 40px;
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        .timeline-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+        .time-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            padding: 8px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+        }
+        .time-label {
+            font-weight: bold;
+        }
+        .time-value {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 12px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>⚙️ Detection Pipeline</h1>
+        <div class="pipeline-container">
+            <div class="pipeline-step">
+                <div class="step-icon">📹</div>
+                <div class="step-title">CCTV Frame</div>
+                <div class="step-desc">Capture live video stream</div>
+            </div>
+            
+            <div class="arrow">→</div>
+            
+            <div class="pipeline-step">
+                <div class="step-icon">⚡</div>
+                <div class="step-title">Pre-process</div>
+                <div class="step-desc">Resize to 640x640, normalize RGB</div>
+            </div>
+            
+            <div class="arrow">→</div>
+            
+            <div class="pipeline-step">
+                <div class="step-icon">🤖</div>
+                <div class="step-title">YOLOv8</div>
+                <div class="step-desc">Inference with bounding box</div>
+            </div>
+            
+            <div class="arrow">→</div>
+            
+            <div class="pipeline-step">
+                <div class="step-icon">🎯</div>
+                <div class="step-title">Confidence Check</div>
+                <div class="step-desc">≥ 0.65? → Action</div>
+            </div>
+            
+            <div class="arrow">→</div>
+            
+            <div class="pipeline-step">
+                <div class="step-icon">🚨</div>
+                <div class="step-title">Auto-Alert</div>
+                <div class="step-desc">Create incident + notify</div>
+            </div>
+        </div>
+        
+        <div class="timeline">
+            <div class="timeline-title">⏱️ Real-time Processing Timeline</div>
+            <div class="time-item">
+                <span class="time-label">Frame Capture:</span>
+                <span class="time-value">~33ms (30 FPS)</span>
+            </div>
+            <div class="time-item">
+                <span class="time-label">Pre-processing:</span>
+                <span class="time-value">~20ms</span>
+            </div>
+            <div class="time-item">
+                <span class="time-label">Model Inference:</span>
+                <span class="time-value">~34ms</span>
+            </div>
+            <div class="time-item">
+                <span class="time-label">Post-processing:</span>
+                <span class="time-value">~15ms</span>
+            </div>
+            <div class="time-item">
+                <span class="time-label">Alert Dispatch:</span>
+                <span class="time-value">~200ms</span>
+            </div>
+            <div class="time-item" style="background: #ffd700; font-weight: bold; color: #333;">
+                <span class="time-label">TOTAL LATENCY:</span>
+                <span class="time-value">&lt; 500ms</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

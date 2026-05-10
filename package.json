@@ -1,0 +1,22 @@
+{
+  "name": "surakshanet-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "free-ports": "kill-port 3000 8001 8002",
+    "predev": "npm run free-ports",
+    "predev:all": "npm run free-ports",
+    "predev:backend": "kill-port 8001",
+    "predev:web": "kill-port 3000",
+    "predev:cctv": "kill-port 8002",
+    "dev": "concurrently -k -n BACKEND,WEB -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend start\"",
+    "dev:all": "concurrently -k -n BACKEND,FRONTEND,FLOOD-AI,CCTV -c cyan,magenta,yellow,green \"npm --prefix backend run dev\" \"npm --prefix frontend start\" \"cd ai-engine && python flood_detection_server.py\" \"cd ai-engine && python -m uvicorn main:app --host 0.0.0.0 --port 8002 --reload\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend start",
+    "dev:cctv": "C:\\\\Users\\\\Asus\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe -m uvicorn main:app --host 0.0.0.0 --port 8002 --reload --app-dir ai-engine"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "kill-port": "^2.0.1"
+  }
+}

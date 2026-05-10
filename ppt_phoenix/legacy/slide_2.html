@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 2</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #1a3a52;
+            padding: 60px 80px;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 60px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+        .problems {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: 1200px;
+            width: 100%;
+        }
+        .problem-box {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            border-left: 4px solid #00a8e8;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            font-size: 1em;
+            line-height: 1.8;
+        }
+        .problem-title {
+            font-weight: 600;
+            margin-bottom: 12px;
+            font-size: 1.15em;
+            color: #0f2557;
+        }
+        .problem-desc {
+            color: #555;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>Current Challenges</h1>
+        <div class="problems">
+            <div class="problem-box">
+                <div class="problem-title">Flood Disaster Response</div>
+                <div class="problem-desc">Unpredictable flooding events cause devastating losses. Communities lack real-time hazard detection and early warning mechanisms.</div>
+            </div>
+            <div class="problem-box">
+                <div class="problem-title">Response Time Latency</div>
+                <div class="problem-desc">Manual monitoring creates critical delays. Lives are lost in the first 30 minutes—every second counts in emergency response.</div>
+            </div>
+            <div class="problem-box">
+                <div class="problem-title">Infrastructure Underutilization</div>
+                <div class="problem-desc">Thousands of CCTV cameras already installed across urban areas remain passive. Their data potential is untapped.</div>
+            </div>
+            <div class="problem-box">
+                <div class="problem-title">Fragmented Stakeholder Coordination</div>
+                <div class="problem-desc">Authorities, citizens, and NGOs operate in isolated silos. Communication failures during crises compound the damage.</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 07</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .zoom-out-container {
+            transform: scale(0.9);
+            transform-origin: center top;
+            animation: zoomOutEffect 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        @keyframes zoomOutEffect {
+            from { transform: scale(1.1); opacity: 0; }
+            to { transform: scale(0.9); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-decor">
+        <svg class="svg-grid" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#gridPattern)"></rect>
+        </svg>
+        <div class="vignette"></div>
+    </div>
+
+    <div class="slide-container">
+        <div class="zoom-out-container flex flex-col flex-1">
+            <div class="mb-10 text-center">
+                <h2 class="orbitron text-5xl font-bold mb-2 uppercase">Tech <span class="text-cyan-400">Stack</span></h2>
+                <div class="w-24 h-1.5 bg-cyan-500 mb-4 mx-auto"></div>
+                <p class="text-slate-500 font-mono text-xs uppercase tracking-[0.4rem]">The Engine Behind SurakshaNet Ecosystem</p>
+            </div>
+
+            <div class="flex-1 flex flex-col gap-8 max-w-7xl mx-auto w-full">
+                <!-- Main Grid -->
+                <div class="grid grid-cols-4 gap-6 animate-fade-up">
+                    <!-- Client -->
+                    <div class="glass-card p-6 border-blue-500/20 hover:bg-blue-500/5 transition-all group relative overflow-hidden">
+                        <div class="text-blue-400 text-4xl mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <h4 class="orbitron text-[11px] font-bold mb-4 tracking-widest text-blue-300 uppercase">Client Side</h4>
+                        <ul class="space-y-2.5 text-[10px] text-slate-400 font-mono">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> REACT 19 & VITE</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> TAILWIND CSS 4.0</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> LEAFLET.JS (GEO)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Server -->
+                    <div class="glass-card p-6 border-green-500/20 hover:bg-green-500/5 transition-all group relative overflow-hidden">
+                        <div class="text-green-400 text-4xl mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <h4 class="orbitron text-[11px] font-bold mb-4 tracking-widest text-green-300 uppercase">Server Core</h4>
+                        <ul class="space-y-2.5 text-[10px] text-slate-400 font-mono">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> NODE.JS / EXPRESS</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> FASTAPI (AI PROXY)</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> WEBSOCKETS (LIVE)</li>
+                        </ul>
+                    </div>
+
+                    <!-- AI -->
+                    <div class="glass-card p-6 border-purple-500/20 hover:bg-purple-500/5 transition-all group relative overflow-hidden shadow-[0_0_40px_rgba(168,85,247,0.1)]">
+                        <div class="text-purple-400 text-4xl mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4 class="orbitron text-[11px] font-bold mb-4 tracking-widest text-purple-300 uppercase">Intelligence</h4>
+                        <ul class="space-y-2.5 text-[10px] text-slate-400 font-mono">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> GEMINI 1.5 FLASH</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> YOLOv8 (VISION)</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> PINECONE (RAG)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Infra -->
+                    <div class="glass-card p-6 border-emerald-500/20 hover:bg-emerald-500/5 transition-all group relative overflow-hidden">
+                        <div class="text-emerald-400 text-4xl mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4 class="orbitron text-[11px] font-bold mb-4 tracking-widest text-emerald-300 uppercase">Data & Cloud</h4>
+                        <ul class="space-y-2.5 text-[10px] text-slate-400 font-mono">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> MONGODB ATLAS</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> GOOGLE CLOUD</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> OPENWEATHER API</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GitHub Terminal -->
+                <div class="bg-slate-950 rounded-xl border border-slate-800 p-8 flex items-center justify-between animate-fade-up animate-delay-2 group relative overflow-hidden shadow-2xl">
+                    <div class="absolute top-0 left-0 w-1.5 h-full bg-cyan-500"></div>
+                    <div class="flex items-center gap-8">
+                        <div class="w-16 h-16 rounded-xl bg-white/5 flex items-center justify-center border border-white/10">
+                            <i class="fab fa-github text-4xl text-white"></i>
+                        </div>
+                        <div>
+                            <div class="text-[10px] font-mono text-cyan-500/50 mb-1 uppercase tracking-widest">$ git remote show origin</div>
+                            <div class="text-2xl font-bold font-mono text-white tracking-tight h-8"></div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-end gap-2">
+                        <div class="px-3 py-1 rounded bg-emerald-500/10 border border-emerald-500/30">
+                            <span class="text-[10px] text-emerald-500 font-bold orbitron uppercase tracking-widest">Stable Build</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-indicator">07 // TECH STACK</div>
+    <div class="nav-controls">
+        <a href="06_live_demo.html" class="btn-nav">
+            <i class="fas fa-chevron-left"></i> PREV
+        </a>
+        <a href="08_impact_vision.html" class="btn-nav">
+            NEXT <i class="fas fa-chevron-right"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') window.location.href = '08_impact_vision.html';
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') window.location.href = '06_live_demo.html';
+        });
+    </script>
+</body>
+</html>

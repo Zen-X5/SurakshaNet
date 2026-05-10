@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 12</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: 1100px;
+            width: 100%;
+        }
+        .impact-section, .scale-section {
+            background: rgba(255,255,255,0.2);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+        .section-title {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 12px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            font-size: 1.1em;
+        }
+        .metric-label {
+            flex: 1;
+        }
+        .metric-value {
+            background: rgba(255,255,255,0.3);
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .scale-chart {
+            margin-top: 20px;
+        }
+        .scale-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            gap: 10px;
+        }
+        .scale-label {
+            width: 100px;
+            font-size: 0.95em;
+        }
+        .scale-bar {
+            flex: 1;
+            height: 20px;
+            background: rgba(255,255,255,0.3);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .scale-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 8px;
+            font-size: 10px;
+            font-weight: bold;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>📈 Impact & Scalability</h1>
+        <div class="content">
+            <!-- Impact Section -->
+            <div class="impact-section">
+                <div class="section-title">🎯 Real-World Impact</div>
+                <div class="metric">
+                    <span class="metric-label">Response Time Reduction</span>
+                    <span class="metric-value">From 2 hrs → 3 mins</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Lives Saved (Est. Phase 1)</span>
+                    <span class="metric-value">500+/year</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Property Protected</span>
+                    <span class="metric-value">₹50+ Crores</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Evacuation Efficiency</span>
+                    <span class="metric-value">+85% improvement</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">First Alert Latency</span>
+                    <span class="metric-value">&lt; 500ms</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Community Trust</span>
+                    <span class="metric-value">Real-time transparency</span>
+                </div>
+            </div>
+            
+            <!-- Scalability Section -->
+            <div class="scale-section">
+                <div class="section-title">🚀 Growth Roadmap</div>
+                <div class="scale-chart">
+                    <div class="scale-item">
+                        <div class="scale-label">Phase 1: Floods</div>
+                        <div class="scale-bar">
+                            <div class="scale-fill" style="width: 100%;">✓</div>
+                        </div>
+                    </div>
+                    <div class="scale-item">
+                        <div class="scale-label">Year 2: Accidents</div>
+                        <div class="scale-bar">
+                            <div class="scale-fill" style="width: 80%;">→</div>
+                        </div>
+                    </div>
+                    <div class="scale-item">
+                        <div class="scale-label">Cities Deployed</div>
+                        <div class="scale-bar">
+                            <div class="scale-fill" style="width: 30%;">3→30</div>
+                        </div>
+                    </div>
+                    <div class="scale-item">
+                        <div class="scale-label">CCTV Feeds</div>
+                        <div class="scale-bar">
+                            <div class="scale-fill" style="width: 40%;">100→5000+</div>
+                        </div>
+                    </div>
+                    <div class="scale-item">
+                        <div class="scale-label">Active Users</div>
+                        <div class="scale-bar">
+                            <div class="scale-fill" style="width: 50%;">10K→1M+</div>
+                        </div>
+                    </div>
+                    <div class="scale-item">
+                        <div class="scale-label">Hazard Types</div>
+                        <div class="scale-bar">
+                            <div class="scale-fill" style="width: 20%;">1→10+</div>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-top: 20px; padding-top: 15px; border-top: 2px solid rgba(255,255,255,0.3); font-size: 1em; line-height: 1.6;">
+                    <strong>5-Year Vision:</strong><br>
+                    Pan-India multi-hazard detection covering 100+ cities, protecting 500M+ citizens.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+Noonmati Flood History and Vulnerability
+
+Noonmati is vulnerable to rain-related waterlogging due to road runoff, drain overload, and nearby developed surfaces that speed up accumulation.
+
+Observed recurring issues:
+- Flooded roads after sustained showers
+- Waterlogging near homes and commercial stretches
+- Drain overflow during peak rainfall windows
+- Repeated nuisance flooding in monsoon conditions
+
+Why the AI should care:
+- Noonmati should be part of the Guwahati flood-prone set whenever rainfall is persistent across the city.
+- It helps the agent distinguish general rain from repeat-impact urban flooding.
+
+Useful retrieval terms:
+Noonmati, waterlogging, road flood, drain overflow, urban runoff, recurring flood-prone pocket.

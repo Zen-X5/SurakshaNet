@@ -1,0 +1,16 @@
+Bharalumukh Flood History and Vulnerability
+
+Bharalumukh is important because river-adjacent and low-lying conditions can worsen flooding when rain and runoff build together.
+
+Observed recurring issues:
+- Surface water and drainage stress during heavy rainfall
+- Flood sensitivity near river-influenced areas
+- Traffic and access disruption in low sections
+- Higher risk when local rain combines with broader basin saturation
+
+Why the AI should care:
+- Bharalumukh should be used as an evidence anchor for river-linked Guwahati flood response.
+- When the agent sees Bharalumukh evidence, it should consider both drainage and basin effects.
+
+Useful retrieval terms:
+Bharalumukh, river influence, low-lying zone, drainage stress, flood sensitivity, Guwahati river corridor.

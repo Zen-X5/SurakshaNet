@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 7</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #0f2557 0%, #1a3a52 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 60px 80px;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 50px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+        .metrics {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 20px;
+            max-width: 1200px;
+            width: 100%;
+            margin-bottom: 50px;
+        }
+        .metric-card {
+            background: rgba(255,255,255,0.08);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid rgba(0,212,255,0.3);
+            text-align: center;
+        }
+        .metric-value {
+            font-size: 2.2em;
+            font-weight: 300;
+            color: #00d4ff;
+            margin-bottom: 8px;
+        }
+        .metric-label {
+            font-size: 0.95em;
+            opacity: 0.85;
+        }
+        .performance-section {
+            background: rgba(255,255,255,0.08);
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid rgba(0,212,255,0.3);
+            max-width: 1200px;
+            width: 100%;
+        }
+        .perf-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(0,212,255,0.3);
+            padding-bottom: 10px;
+        }
+        .perf-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            padding: 10px 0;
+            opacity: 0.9;
+        }
+        .perf-label {
+            font-size: 0.95em;
+        }
+        .perf-value {
+            background: rgba(0,212,255,0.2);
+            padding: 6px 14px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>Performance Metrics</h1>
+        <div class="metrics">
+            <div class="metric-card">
+                <div class="metric-value">87%</div>
+                <div class="metric-label">mAP50 Accuracy</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.34s</div>
+                <div class="metric-label">Inference Latency</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">28 min</div>
+                <div class="metric-label">Total Training Time</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">12 MB</div>
+                <div class="metric-label">Model Size</div>
+            </div>
+        </div>
+        
+        <div class="performance-section">
+            <div class="perf-title">Detailed Performance Analysis</div>
+            
+            <div class="perf-row">
+                <span class="perf-label">Precision (Correctly Identified Floods)</span>
+                <span class="perf-value">0.85</span>
+            </div>
+            <div class="perf-row">
+                <span class="perf-label">Recall (Total Detections)</span>
+                <span class="perf-value">0.89</span>
+            </div>
+            <div class="perf-row">
+                <span class="perf-label">False Positive Rate</span>
+                <span class="perf-value">&lt; 2%</span>
+            </div>
+            <div class="perf-row">
+                <span class="perf-label">Real-time Processing Speed (GPU)</span>
+                <span class="perf-value">30 FPS @ 640p</span>
+            </div>
+            <div class="perf-row">
+                <span class="perf-label">Concurrent Stream Capacity</span>
+                <span class="perf-value">100+ feeds on T4 GPU</span>
+            </div>
+            <div class="perf-row">
+                <span class="perf-label">End-to-End Response Time</span>
+                <span class="perf-value">&lt; 500ms</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

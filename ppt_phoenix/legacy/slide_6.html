@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 6</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #1a3a52;
+        }
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 80px;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 40px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+        .content {
+            display: flex;
+            gap: 60px;
+            max-width: 1300px;
+            width: 100%;
+            align-items: center;
+        }
+        .dataset-info {
+            flex: 1;
+        }
+        .stat-section {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+        .section-title {
+            font-weight: 600;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            color: #0f2557;
+            border-bottom: 2px solid #00a8e8;
+            padding-bottom: 10px;
+        }
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .stat-label {
+            font-weight: 500;
+            color: #333;
+        }
+        .stat-value {
+            background: #e3f2fd;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #0f2557;
+        }
+        .graph-container {
+            flex: 1;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .graph-title {
+            text-align: center;
+            color: #0f2557;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        svg {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>Dataset & Training Specifications</h1>
+        <div class="content">
+            <div class="dataset-info">
+                <div class="stat-section">
+                    <div class="section-title">Dataset Composition</div>
+                    <div class="stat-row">
+                        <span class="stat-label">Total Images:</span>
+                        <span class="stat-value">13,922</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Training Set:</span>
+                        <span class="stat-value">9,745 (70%)</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Validation Set:</span>
+                        <span class="stat-value">4,177 (30%)</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Source Datasets:</span>
+                        <span class="stat-value">3 Kaggle sources</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Format:</span>
+                        <span class="stat-value">5-channel TIFF + masks</span>
+                    </div>
+                </div>
+                
+                <div class="stat-section">
+                    <div class="section-title">Training Configuration</div>
+                    <div class="stat-row">
+                        <span class="stat-label">Model Architecture:</span>
+                        <span class="stat-value">YOLOv8 nano</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Total Epochs:</span>
+                        <span class="stat-value">60</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Batch Size:</span>
+                        <span class="stat-value">16</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Image Size:</span>
+                        <span class="stat-value">640x640 pixels</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">GPU Infrastructure:</span>
+                        <span class="stat-value">T4 GPU (Colab)</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Estimated Training Time:</span>
+                        <span class="stat-value">28 minutes</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="graph-container">
+                <div class="graph-title">Training Progress Curve</div>
+                <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="50" y1="250" x2="380" y2="250" stroke="#ddd" stroke-width="2"/>
+                    <line x1="50" y1="50" x2="50" y2="250" stroke="#ddd" stroke-width="2"/>
+                    
+                    <line x1="50" y1="200" x2="380" y2="200" stroke="#eee" stroke-width="1" stroke-dasharray="5,5"/>
+                    <line x1="50" y1="150" x2="380" y2="150" stroke="#eee" stroke-width="1" stroke-dasharray="5,5"/>
+                    <line x1="50" y1="100" x2="380" y2="100" stroke="#eee" stroke-width="1" stroke-dasharray="5,5"/>
+                    
+                    <text x="30" y="255" font-size="11" fill="#999">0</text>
+                    <text x="25" y="205" font-size="11" fill="#999">25</text>
+                    <text x="25" y="155" font-size="11" fill="#999">50</text>
+                    <text x="25" y="105" font-size="11" fill="#999">75</text>
+                    <text x="20" y="55" font-size="11" fill="#999">100</text>
+                    
+                    <text x="48" y="270" font-size="11" fill="#999">0</text>
+                    <text x="138" y="270" font-size="11" fill="#999">15</text>
+                    <text x="228" y="270" font-size="11" fill="#999">30</text>
+                    <text x="308" y="270" font-size="11" fill="#999">45</text>
+                    <text x="368" y="270" font-size="11" fill="#999">60</text>
+                    
+                    <polyline points="50,200 65,185 80,170 95,155 110,145 125,135 140,125 155,115 170,108 185,103 200,100 215,98 230,97 245,96 260,95 275,95 290,94 305,94 320,94 335,94 350,94 365,94 380,94" 
+                              fill="none" stroke="#00a8e8" stroke-width="3" stroke-linejoin="round"/>
+                    
+                    <polyline points="50,240 65,235 80,225 95,215 110,205 125,195 140,185 155,175 170,165 185,155 200,145 215,135 230,125 245,120 260,115 275,110 290,105 305,100 320,98 335,96 350,95 365,94 380,93" 
+                              fill="none" stroke="#d32f2f" stroke-width="3" stroke-linejoin="round"/>
+                    
+                    <line x1="60" y1="30" x2="90" y2="30" stroke="#00a8e8" stroke-width="3"/>
+                    <text x="100" y="35" font-size="11" fill="#333">mAP50</text>
+                    
+                    <line x1="190" y1="30" x2="220" y2="30" stroke="#d32f2f" stroke-width="3"/>
+                    <text x="230" y="35" font-size="11" fill="#333">Loss</text>
+                    
+                    <text x="200" y="295" font-size="12" fill="#0f2557" font-weight="bold" text-anchor="middle">Epochs →</text>
+                    <text x="15" y="150" font-size="12" fill="#0f2557" font-weight="bold" text-anchor="middle" transform="rotate(-90 15 150)">Metrics ↑</text>
+                </svg>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

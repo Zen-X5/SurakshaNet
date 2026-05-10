@@ -1,0 +1,16 @@
+Rukminigaon Flood History and Vulnerability
+
+Rukminigaon is a known urban flood pocket where rainfall can pool quickly across residential roads, business areas, and adjoining lanes.
+
+Observed recurring issues:
+- Persistent surface water after intense rain
+- Drain blockage near developed corridors
+- Local overflow affecting travel and business access
+- Higher sensitivity when nearby zones are already saturated
+
+Why the AI should care:
+- Rukminigaon should be linked to short-window flood spikes and repeated monsoon waterlogging.
+- A strong forecast plus adjacent locality hits should raise the confidence score for Guwahati flood prediction.
+
+Useful retrieval terms:
+Rukminigaon, recurring flooding, urban runoff, blocked drains, water accumulation, Guwahati flood-prone ward.

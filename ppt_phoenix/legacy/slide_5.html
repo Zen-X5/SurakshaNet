@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaNet - Slide 5</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #0f2557 0%, #1a3a52 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+        }
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 80px;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 40px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+        .content {
+            display: flex;
+            gap: 60px;
+            align-items: flex-start;
+            max-width: 1300px;
+            width: 100%;
+        }
+        .features {
+            flex: 1;
+        }
+        .feature {
+            margin-bottom: 20px;
+            background: rgba(255,255,255,0.05);
+            padding: 16px;
+            border-radius: 6px;
+            border-left: 3px solid #00d4ff;
+        }
+        .feature-title {
+            font-weight: 600;
+            margin-bottom: 6px;
+            font-size: 1em;
+        }
+        .feature-desc {
+            font-size: 0.9em;
+            opacity: 0.85;
+            line-height: 1.5;
+        }
+        .mockup {
+            flex: 1;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            color: #333;
+        }
+        .mockup-title {
+            text-align: center;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #0f2557;
+            font-size: 1.05em;
+        }
+        .mockup-box {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            border-left: 3px solid #00d4ff;
+            font-size: 0.9em;
+        }
+        .mockup-label {
+            font-weight: 600;
+            color: #0f2557;
+            margin-bottom: 5px;
+        }
+        .mockup-value {
+            color: #00a8e8;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+        .action-box {
+            background: #e3f2fd;
+            padding: 12px;
+            border-radius: 6px;
+            margin-top: 12px;
+            font-size: 0.85em;
+            color: #1a3a52;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>Flood Detection Live: Phase 1</h1>
+        <div class="content">
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-title">Real-time Detection</div>
+                    <div class="feature-desc">YOLOv8 model processes CCTV frames in under 100ms</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-title">High Precision</div>
+                    <div class="feature-desc">Trained on 13,922 high-quality flood images from multiple geographic regions</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-title">Instant Notifications</div>
+                    <div class="feature-desc">Confidence ≥ 0.65 triggers automatic incident creation and stakeholder alerts</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-title">Edge Deployment</div>
+                    <div class="feature-desc">Runs on GPU infrastructure. No cloud latency dependencies.</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-title">Scalable Architecture</div>
+                    <div class="feature-desc">Simultaneous monitoring of 100+ CCTV feeds</div>
+                </div>
+            </div>
+            <div class="mockup">
+                <div class="mockup-title">Sample Detection Output</div>
+                <div class="mockup-box">
+                    <div class="mockup-label">Zone</div>
+                    <div>Downtown District - Camera HQ-01</div>
+                </div>
+                <div class="mockup-box">
+                    <div class="mockup-label">Detection Result</div>
+                    <div style="color: #d32f2f; font-weight: 600;">FLOOD DETECTED</div>
+                </div>
+                <div class="mockup-box">
+                    <div class="mockup-label">Confidence</div>
+                    <div class="mockup-value">0.87</div>
+                </div>
+                <div class="mockup-box">
+                    <div class="mockup-label">Bounding Box</div>
+                    <div>x=245, y=180, w=380, h=320</div>
+                </div>
+                <div class="action-box">
+                    <strong>Automated Actions Triggered:</strong><br>
+                    ✓ Incident #4521 created<br>
+                    ✓ SMS sent to 2,340 citizens<br>
+                    ✓ Mobile notifications dispatched<br>
+                    ✓ NGO dashboard updated<br>
+                    ✓ Authority portal alerted
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

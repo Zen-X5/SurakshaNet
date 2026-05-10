@@ -1,0 +1,206 @@
+{
+  "lastRunAt": "2026-05-07T17:41:01.673Z",
+  "predictionsById": {
+    "pred-flood-maligaon-26157-91683": {
+      "id": "pred-flood-maligaon-26157-91683",
+      "type": "FLOOD",
+      "severity": "MEDIUM",
+      "severityRank": 2,
+      "confidence_score": 47,
+      "rainfall24hMm": 0.7,
+      "rainfall48hMm": 1.8,
+      "max3hRainMm": 0.8,
+      "location": {
+        "lat": 26.156871,
+        "lng": 91.68319,
+        "address": "Maligaon (Ulubari-Outpost)"
+      },
+      "evidence_ids": [
+        "guwahati.txt#0",
+        "guwahati_locality_index.txt#0",
+        "meghalaya_cherrapunji_runoff.txt#0",
+        "anil_nagar.txt#0"
+      ],
+      "decision_trace": [
+        "locality=Maligaon",
+        "rain24=0.7mm",
+        "rain48=1.8mm",
+        "wet_streak=1",
+        "weather_score=35.336",
+        "historical_score=54",
+        "runoff_score=35.8",
+        "confidence=47"
+      ],
+      "locality_profile": {
+        "name": "Maligaon",
+        "rain24_trigger_mm": 6,
+        "rain48_trigger_mm": 14,
+        "wet_streak_trigger": 2,
+        "weather_boost": 11,
+        "confidence_boost": 5,
+        "critical_rain48_mm": 70
+      }
+    },
+    "pred-flood-maligaon-26158-91692": {
+      "id": "pred-flood-maligaon-26158-91692",
+      "type": "FLOOD",
+      "severity": "MEDIUM",
+      "severityRank": 2,
+      "confidence_score": 47,
+      "rainfall24hMm": 0.7,
+      "rainfall48hMm": 1.8,
+      "max3hRainMm": 0.7,
+      "location": {
+        "lat": 26.15768,
+        "lng": 91.691949,
+        "address": "Maligaon (Maligaon Outpost)"
+      },
+      "evidence_ids": [
+        "guwahati.txt#0",
+        "guwahati_locality_index.txt#0",
+        "meghalaya_cherrapunji_runoff.txt#0",
+        "anil_nagar.txt#0"
+      ],
+      "decision_trace": [
+        "locality=Maligaon",
+        "rain24=0.7mm",
+        "rain48=1.8mm",
+        "wet_streak=1",
+        "weather_score=35.198499999999996",
+        "historical_score=54",
+        "runoff_score=35.8",
+        "confidence=47"
+      ],
+      "locality_profile": {
+        "name": "Maligaon",
+        "rain24_trigger_mm": 6,
+        "rain48_trigger_mm": 14,
+        "wet_streak_trigger": 2,
+        "weather_boost": 11,
+        "confidence_boost": 5,
+        "critical_rain48_mm": 70
+      }
+    },
+    "pred-flood-guwahati-26158-91673": {
+      "id": "pred-flood-guwahati-26158-91673",
+      "type": "FLOOD",
+      "severity": "MEDIUM",
+      "severityRank": 2,
+      "confidence_score": 48,
+      "rainfall24hMm": 0.7,
+      "rainfall48hMm": 1.8,
+      "max3hRainMm": 0.8,
+      "location": {
+        "lat": 26.158081,
+        "lng": 91.673226,
+        "address": "Guwahati (Jalukbari)"
+      },
+      "evidence_ids": [
+        "guwahati.txt#0",
+        "guwahati_locality_index.txt#0",
+        "meghalaya_cherrapunji_runoff.txt#0",
+        "anil_nagar.txt#0"
+      ],
+      "decision_trace": [
+        "locality=Jalukbari",
+        "rain24=0.7mm",
+        "rain48=1.8mm",
+        "wet_streak=1",
+        "weather_score=36.336",
+        "historical_score=54",
+        "runoff_score=35.8",
+        "confidence=48"
+      ],
+      "locality_profile": {
+        "name": "Jalukbari",
+        "rain24_trigger_mm": 6,
+        "rain48_trigger_mm": 14,
+        "wet_streak_trigger": 2,
+        "weather_boost": 12,
+        "confidence_boost": 6,
+        "critical_rain48_mm": 72
+      }
+    },
+    "pred-flood-six-mile-six-mile-drain-gate-26148-91805": {
+      "id": "pred-flood-six-mile-six-mile-drain-gate-26148-91805",
+      "type": "FLOOD",
+      "severity": "MEDIUM",
+      "severityRank": 2,
+      "confidence_score": 44,
+      "rainfall24hMm": 0.6,
+      "rainfall48hMm": 1.8,
+      "max3hRainMm": 0.6,
+      "location": {
+        "lat": 26.1479,
+        "lng": 91.8054,
+        "address": "Six Mile (Six Mile Drain Gate)"
+      },
+      "evidence_ids": [
+        "guwahati.txt#0",
+        "guwahati_locality_index.txt#0",
+        "anil_nagar.txt#0",
+        "meghalaya_cherrapunji_runoff.txt#0"
+      ],
+      "decision_trace": [
+        "locality=Guwahati",
+        "rain24=0.6mm",
+        "rain48=1.8mm",
+        "wet_streak=1",
+        "weather_score=31.9535",
+        "historical_score=54",
+        "runoff_score=35.8",
+        "confidence=44"
+      ],
+      "locality_profile": {
+        "name": "Guwahati",
+        "rain24_trigger_mm": 8,
+        "rain48_trigger_mm": 18,
+        "wet_streak_trigger": 2,
+        "weather_boost": 8,
+        "confidence_boost": 4,
+        "critical_rain48_mm": 80
+      }
+    },
+    "pred-flood-khanapara-khanapara-underpass-drain-26140-91814": {
+      "id": "pred-flood-khanapara-khanapara-underpass-drain-26140-91814",
+      "type": "FLOOD",
+      "severity": "MEDIUM",
+      "severityRank": 2,
+      "confidence_score": 45,
+      "rainfall24hMm": 0.8,
+      "rainfall48hMm": 2,
+      "max3hRainMm": 0.8,
+      "location": {
+        "lat": 26.1402,
+        "lng": 91.8144,
+        "address": "Khanapara (Khanapara Underpass Drain)"
+      },
+      "evidence_ids": [
+        "guwahati.txt#0",
+        "guwahati_locality_index.txt#0",
+        "anil_nagar.txt#0",
+        "meghalaya_cherrapunji_runoff.txt#0"
+      ],
+      "decision_trace": [
+        "locality=Guwahati",
+        "rain24=0.8mm",
+        "rain48=2.0mm",
+        "wet_streak=1",
+        "weather_score=32.9625",
+        "historical_score=54",
+        "runoff_score=36.0",
+        "confidence=45"
+      ],
+      "locality_profile": {
+        "name": "Guwahati",
+        "rain24_trigger_mm": 8,
+        "rain48_trigger_mm": 18,
+        "wet_streak_trigger": 2,
+        "weather_boost": 8,
+        "confidence_boost": 4,
+        "critical_rain48_mm": 80
+      }
+    }
+  },
+  "nextDelayMinutes": 20
+}

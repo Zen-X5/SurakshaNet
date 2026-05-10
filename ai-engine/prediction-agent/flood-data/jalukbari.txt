@@ -1,0 +1,16 @@
+Jalukbari Flood History and Vulnerability
+
+Jalukbari is exposed to flooding and waterlogging because runoff can collect near transport corridors, low-lying road sections, and drainage outlets.
+
+Observed recurring issues:
+- Rain-triggered road flooding
+- Slow drainage around busy junctions
+- Traffic slowdown and access issues
+- Increased sensitivity when upstream runoff is high
+
+Why the AI should care:
+- Jalukbari should be considered a key connector locality for flood-risk prediction.
+- It is especially relevant when flood evidence suggests broader western Guwahati impacts.
+
+Useful retrieval terms:
+Jalukbari, transport corridor flooding, road runoff, drainage outlet, recurring monsoon flood.
